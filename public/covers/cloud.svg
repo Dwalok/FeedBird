@@ -1,0 +1,10 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="48" fill="#071423"/>
+  <circle cx="252" cy="164" r="214" fill="#38BDF8" fill-opacity="0.26"/>
+  <circle cx="980" cy="568" r="244" fill="#F59E0B" fill-opacity="0.18"/>
+  <rect x="88" y="96" width="1024" height="528" rx="38" fill="#0E1C30" stroke="#203149"/>
+  <path d="M246 470C246 420 288 382 340 382C360 382 378 388 394 398C412 350 458 316 512 316C580 316 636 370 642 438C650 434 660 432 670 432C718 432 758 470 758 518H246V470Z" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="3"/>
+  <path d="M484 520C484 468 526 430 578 430C596 430 612 434 626 444C644 402 684 372 732 372C794 372 846 422 854 484C864 480 874 478 886 478C932 478 970 514 970 560H484V520Z" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-width="3"/>
+  <text x="126" y="182" fill="#E0F2FE" font-family="Arial, sans-serif" font-size="84" font-weight="700">CLOUD</text>
+  <text x="128" y="246" fill="#94A3B8" font-family="Arial, sans-serif" font-size="30">Platform, Kubernetes, infra economics</text>
+</svg>
